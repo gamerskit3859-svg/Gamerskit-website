@@ -1,0 +1,12 @@
+```
+# Compressed archives
+*.tar.gz
+*.bundle
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
